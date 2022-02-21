@@ -12,8 +12,7 @@ The list of data tables for functional conversion:
 Due to the complexity of the data model each table is converted by a different mapping file. The naming convention is [table-name].ttl for mapping files. eg: actors.ttl is the mapping file for the actors table.
 
 Example:
-
-@prefix rr: <http://www.w3.org/ns/r2rml#>. 
+`@prefix rr: <http://www.w3.org/ns/r2rml#>. 
 @prefix pr: <http://www.nationalarchives.gov.uk/PRONOM/>
 @prefix tool: <http://www.nationalarchives.gov.uk/PRONOM/tool.>
 
@@ -44,10 +43,5 @@ SELECT [tool_id]
      ,[tool_description]
      ,[class_name]
  FROM [PRONOM6].[dbo].[tools]
-""" .
+""" .`
 
-
-
-
-
- 
