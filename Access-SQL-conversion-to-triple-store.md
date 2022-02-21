@@ -9,6 +9,43 @@ The list of data tables for functional conversion:
  
 [pronomtables.txt](https://github.com/nationalarchives/pronom-ld-beta/files/8110154/pronomtables.txt)
 
+Due to the complexity of the data model each table is converted by a different mapping file. The naming convention is [table-name].ttl for mapping files. eg: actors.ttl is the mapping file for the actors table.
+
+Example:
+
+@prefix rr: <http://www.w3.org/ns/r2rml#>. 
+@prefix pr: <http://www.nationalarchives.gov.uk/PRONOM/>
+@prefix tool: <http://www.nationalarchives.gov.uk/PRONOM/tool.>
+
+
+<#PRONOM6/tools>
+ 	rr:logicalTable [ rr:tableName "PRONOM6.dbo.tools" ];
+ 	rr:subjectMap [
+ 		rr:template "http://www.nationalarchives.gov.uk/PRONOM/id/Tool/{tool_id}";
+ 		rr:class pr:Tool;
+ 	];
+ 	rr:predicateObjectMap [
+        rr:predicate tool:ToolName;
+        rr:objectMap [ rr:column "tool_name" ];
+    ];
+ 	rr:predicateObjectMap [
+        rr:predicate tool:ToolDescription;
+        rr:objectMap [ rr:column "tool_description" ];
+ 	];
+ 	rr:predicateObjectMap [
+        rr:predicate tool:ClassName;
+        rr:objectMap [ rr:column "class_name" ];
+ 	];
+ 	.
+
+ <#PRONOM6/tools#view> rr:sqlQuery """
+SELECT [tool_id]
+     ,[tool_name]
+     ,[tool_description]
+     ,[class_name]
+ FROM [PRONOM6].[dbo].[tools]
+""" .
+
 
 
 
