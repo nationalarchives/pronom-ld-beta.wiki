@@ -46,3 +46,10 @@ SELECT [tool_id]
  FROM [PRONOM6].[dbo].[tools]
 """ .`
 
+
+Example output expressed as RDF Triple:
+
+`<http://www.nationalarchives.gov.uk/PRONOM/id/ComponentManifestationFormatsLink/2>
+        a       <http://www.nationalarchives.gov.uk/PRONOM/ComponentManifestationFormatsLink> ;
+        <http://www.nationalarchives.gov.uk/PRONOM/componentManifestationFormatsLink.FileFormatId>
+                11 , 106 , 734 , 408 , 105 , 733 , 407 , 690 , 8 , 406 , 405 , 688 , 188 .`
