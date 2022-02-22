@@ -13,7 +13,8 @@ Due to the complexity of the data model each table is converted by a different m
 
 Example:
 
-`@prefix rr: <http://www.w3.org/ns/r2rml#>. 
+```
+@prefix rr: <http://www.w3.org/ns/r2rml#>. 
 @prefix pr: <http://www.nationalarchives.gov.uk/PRONOM/>
 @prefix tool: <http://www.nationalarchives.gov.uk/PRONOM/tool.>
 
@@ -44,12 +45,15 @@ SELECT [tool_id]
      ,[tool_description]
      ,[class_name]
  FROM [PRONOM6].[dbo].[tools]
-""" .`
+""" .
+```
 
 
 Example output expressed as RDF Triple:
 
-`<http://www.nationalarchives.gov.uk/PRONOM/id/ComponentManifestationFormatsLink/2>
+```
+<http://www.nationalarchives.gov.uk/PRONOM/id/ComponentManifestationFormatsLink/2>
         a       <http://www.nationalarchives.gov.uk/PRONOM/ComponentManifestationFormatsLink> ;
         <http://www.nationalarchives.gov.uk/PRONOM/componentManifestationFormatsLink.FileFormatId>
-                11 , 106 , 734 , 408 , 105 , 733 , 407 , 690 , 8 , 406 , 405 , 688 , 188 .`
+                11 , 106 , 734 , 408 , 105 , 733 , 407 , 690 , 8 , 406 , 405 , 688 , 188 .
+```
