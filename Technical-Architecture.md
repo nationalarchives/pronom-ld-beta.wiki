@@ -1,21 +1,24 @@
 
 ## Frontend:
-Webpack - bundler configured to output HTML
-Pug - Templating language
-SCSS - Styling preprocessor
-Babel - JS transpilation and polyfilling
+* Webpack - bundler configured to output HTML
+* Pug - Templating language
+* SCSS - Styling preprocessor
+* Babel - JS transpilation and polyfilling
 ## Backend:
-Gradle - Dependency Manager
-Spring Boot - Web framework
-Jena - RDF Library
-Txtmark - Markdown processor
+* Gradle - Dependency Manager
+* Spring Boot - Web framework
+* Fuseki - RDF Library
+* Txtmark - Markdown processor
+
 User management:
-Keycloak - User management suite (it's not a suite but I can't think of a better word)
+* Keycloak - User Authentication
+
 Triplestore:
-Jena Fuseki (TDB) - Triplestore
+* Jena Fuseki (TDB) - Triplestore
+
 Deployment/DevOps:
-Docker - All projects are built into a Docker image before deployment
-Terraform - "Infrastructure as Code" tool  
+* Docker - All projects are built into a Docker image before deployment
+* Terraform - "Infrastructure as Code" tool  (AWS deployment manager)
 
 ## Spring
 
