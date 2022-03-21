@@ -57,3 +57,10 @@ Example output expressed as RDF Triple:
         <http://www.nationalarchives.gov.uk/PRONOM/componentManifestationFormatsLink.FileFormatId>
                 11 , 106 , 734 , 408 , 105 , 733 , 407 , 690 , 8 , 406 , 405 , 688 , 188 .
 ```
+
+The conversion follows the data model provided as closely as possible. To retain access to information not covered by the data model, remaining tables were converted using a simple approach that used table and column names as a base to create predicate and entity names, e.g.:
+
+compression_types table -> CompressionType class
+release_date column -> ReleaseDate predicate
+
+One column was dropped and is not converted - it was agreed that source_id from the actors table was deemed redundant. There may be other redundant columns still present, but their presence will not hinder the application in any way.
