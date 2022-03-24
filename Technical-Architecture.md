@@ -1,4 +1,4 @@
-
+![PRONOM System Workflow](https://wallscope.co.uk/images/PRONOM-System-Workflow.png)
 ## Frontend:
 * Webpack - bundler configured to output HTML
 * Pug - Templating language
